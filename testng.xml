@@ -1,0 +1,11 @@
+<suite name="SauceDemoSuite">
+
+    <test name="SauceDemoTests">
+
+        <classes>
+            <class name="tests.SauceDemoTest"/>
+        </classes>
+
+    </test>
+
+</suite>
